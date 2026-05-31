@@ -71,3 +71,4 @@ Ensure you have Rust and Cargo installed.
 ### Refraction / Insights
 Writing idiomatic Rust under a 100-line limit forces a deep focus on Rust's built-in string slicing, iteration, and shadowing. Redeclaring shadowed variables like `pts` in different processing blocks was key to saving variable space while keeping the variable names within the 3-character limit.
 # ninja-md
+# ninja-md
